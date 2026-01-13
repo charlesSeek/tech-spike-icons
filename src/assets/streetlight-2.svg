@@ -1,0 +1,25 @@
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_1_447)">
+<mask id="mask0_1_447" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16">
+<path d="M16 0H0V16H16V0Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_1_447)">
+<path d="M16 0H0V16H16V0Z" fill="white"/>
+<path d="M8 12.556C10.5162 12.556 12.556 10.5162 12.556 8C12.556 5.48379 10.5162 3.444 8 3.444C5.48379 3.444 3.444 5.48379 3.444 8C3.444 10.5162 5.48379 12.556 8 12.556Z" fill="#FE6B02"/>
+<path d="M8 5.5V0.5" stroke="#FE6B02" stroke-miterlimit="10" stroke-linecap="square"/>
+<path d="M5.51 5.49L3.5 3.5" stroke="#FE6B02" stroke-miterlimit="10" stroke-linecap="square"/>
+<path d="M8 15.601V13.601" stroke="#FE6B02" stroke-miterlimit="10" stroke-linecap="square"/>
+<path d="M5.5 8.01099H0.5" stroke="#FE6B02" stroke-miterlimit="10" stroke-linecap="square"/>
+<path d="M15.542 8.01099H10.5" stroke="#FE6B02" stroke-miterlimit="10" stroke-linecap="square"/>
+<path d="M8 15.601V10.501" stroke="#FE6B02" stroke-miterlimit="10" stroke-linecap="square"/>
+<path d="M12.5 12.499L10.48 10.521" stroke="#FE6B02" stroke-miterlimit="10" stroke-linecap="square"/>
+<path d="M12.5 3.5L10.5 5.5" stroke="#FE6B02" stroke-miterlimit="10" stroke-linecap="square"/>
+<path d="M5.508 10.508L3.5 12.5" stroke="#FE6B02" stroke-miterlimit="10" stroke-linecap="square"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_1_447">
+<rect width="16" height="16" fill="white"/>
+</clipPath>
+</defs>
+</svg>
